@@ -1,3 +1,52 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "basico-1",
+      "description": "Imagem para o módulo de orçamento inteligente",
+      "imageUrl": "https://images.unsplash.com/photo-1640373775744-642a982c5bc6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHx3ZWRkaW5nJTIwc2F2aW5nc3xlbnwwfHx8fDE3NjI4NzE0Mjd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "wedding savings"
+    },
+    {
+      "id": "completo-1",
+      "description": "Imagem para o módulo de fundamentos do casamento econômico",
+      "imageUrl": "https://images.unsplash.com/photo-1581017381153-d8d61f603589?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8d2VkZGluZyUyMHBsYW5uaW5nfGVufDB8fHx8MTc2Mjg3MDQ3OHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "wedding planning"
+    },
+    {
+      "id": "completo-2",
+      "description": "Imagem para o módulo de negociação com fornecedores",
+      "imageUrl": "https://images.unsplash.com/photo-1635139883269-5665b2647ce8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHx3ZWRkaW5nJTIwdmVuZG9yc3xlbnwwfHx8fDE3NjI4NzE0Mjd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "wedding vendors"
+    },
+    {
+      "id": "completo-3",
+      "description": "Imagem para o módulo de decoração DIY",
+      "imageUrl": "https://images.unsplash.com/photo-1632316962873-47ee3d309f02?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHx3ZWRkaW5nJTIwZGVjb3JhdGlvbnxlbnwwfHx8fDE3NjI4NzA0Nzh8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "wedding decoration"
+    },
+    {
+      "id": "completo-4",
+      "description": "Imagem para o módulo de banquete econômico",
+      "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHx3ZWRkaW5nJTIwZm9vZHxlbnwwfHx8fDE3NjI4NzE0Mjd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "wedding food"
+    },
+    {
+      "id": "completo-5",
+      "description": "Imagem para o módulo de vestido e traje",
+      "imageUrl": "https://images.unsplash.com/photo-1532454781337-fc3edff34f91?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHx3ZWRkaW5nJTIwZHJlc3N8ZW58MHx8fHwxNzYyODUwNDc3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "wedding dress"
+    },
+    {
+      "id": "completo-6",
+      "description": "Imagem para o módulo de detalhes como convites e lembrancinhas",
+      "imageUrl": "https://images.unsplash.com/photo-1637616919953-5943e10bd4bf?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHx3ZWRkaW5nJTIwZGV0YWlsc3xlbnwwfHx8fDE3NjI4NzE0Mjd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "wedding details"
+    },
+    {
+      "id": "completo-7",
+      "description": "Imagem para o módulo de lua de mel econômica",
+      "imageUrl": "https://images.unsplash.com/photo-1713965588378-4771f415f2f7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHx3ZWRkaW5nJTIwaG9uZXltb29ufGVufDB8fHx8MTc2Mjg3MTQyN3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "wedding honeymoon"
+    }
+  ]
 }
